@@ -1,8 +1,7 @@
 # ffmpeg-windows-build-helpers
 
-This script is a fork of [Roger Pack's ffmpeg-windows-build-helpers](https://github.com/rdp/ffmpeg-windows-build-helpers). It helps me to compile (FFmpeg) binaries that are Windows XP compatible _and_ will work on old CPUs without SSE2 instruction sets (like my own AMD Athlon XP 3200+).  
-FFmpeg has officially dropped support for Windows XP, but I'll try to create fresh binaries and update the script nonetheless.
+This old script was a fork of [Roger Pack's ffmpeg-windows-build-helpers](https://github.com/rdp/ffmpeg-windows-build-helpers). It helped me to compile (FFmpeg) binaries that were Windows XP compatible _and_ would work on old CPUs without SSE2 instruction sets (like my own AMD Athlon XP 3200+).  
+FFmpeg had officially dropped support for Windows XP, but I've tried to create fresh binaries and update the script nonetheless. Until december 2024 that is, when my old pc, after more than 20 years of service, stopped working.
 
-**Binaries:** https://rwijnsma.home.xs4all.nl/files/ffmpeg/?C=M;O=D  
-**Other stuff:** https://rwijnsma.home.xs4all.nl/files  
-**Discussion and more info:** https://forum.doom9.org/showthread.php?t=181802
+**Old binaries:** https://reino.synology.me/  
+**Old discussion-thread:** https://forum.doom9.org/showthread.php?t=181802
